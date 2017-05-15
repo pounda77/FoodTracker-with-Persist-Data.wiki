@@ -20,7 +20,7 @@ Welcome to the FoodTracker-with-Persist-Data wiki!
 ### App Design
 
 #### Objective
-Create an app 
+To provide weather information for students at Branson School. The app will give students temperature data for Ross
 
 #### Audience
 [who is this app targeting?]
